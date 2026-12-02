@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GWA Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>GWA Calculator</h1>
+            <p>Grade Weighted Average Calculator</p>
+        </header>
+
+        <div class="result-card">
+            <p>Your General Weighted Average</p>
+            <h2 id="gwa">0.00</h2>
+            <span id="totalUnits">Total Units: 0</span>
+        </div>
+
+        <div class="subjects">
+            <h3>Subject Grades</h3>
+
+            <div id="subjectList"></div>
+
+            <button class="add-btn" onclick="addSubject()">
+                + Add Subject
+            </button>
+        </div>
+
+        <button class="calculate-btn" onclick="calculateGWA()">
+            Calculate GWA
+        </button>
+
+        <button class="reset-btn" onclick="resetCalculator()">
+            Reset Calculator
+        </button>
+
+        <footer>
+            GWA Calculator | Student Tool
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
