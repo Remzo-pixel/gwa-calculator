@@ -53,7 +53,7 @@ function calculateGWA() {
     const gwa = totalWeighted / totalUnits;
 
     document.getElementById("gwa").textContent =
-        gwa.toFixed(2);
+        gwa.toFixed(4);
 
     document.getElementById("totalUnits").textContent =
         "Total Units: " + totalUnits;
